@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Admin — IPVS Bangladesh Chapter</title>
+<link rel="icon" href="images/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<section class="login-screen" id="loginScreen">
+  <div class="login-box">
+    <img src="images/logo.png" alt="IPVS" class="login-logo">
+    <h1>Admin Login</h1>
+    <p>IPVS Bangladesh Chapter — website management</p>
+    <form id="loginForm" autocomplete="off">
+      <label>Username<input id="lUser" type="text" required autofocus></label>
+      <label>Password<input id="lPass" type="password" required></label>
+      <button class="btn primary" type="submit">Log in</button>
+      <p class="err" id="lErr"></p>
+    </form>
+    <a class="back" href="index.html">← Back to website</a>
+  </div>
+</section>
+
+<!-- DASHBOARD -->
+<div class="dash" id="dash" hidden>
+  <aside class="side" id="side">
+    <div class="side-top"><img src="images/logo.png" alt=""><div><strong>Admin Panel</strong><small>IPVS Bangladesh</small></div></div>
+    <nav id="tabs"></nav>
+    <div class="side-bottom">
+      <a href="index.html" target="_blank">View website ↗</a>
+      <button id="logoutBtn" class="linklike">Log out</button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="topbar">
+      <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+      <h2 id="panelTitle">Dashboard</h2>
+      <div class="actions">
+        <span class="state" id="stateTxt"></span>
+        <button class="btn primary" id="saveBtn">Save changes</button>
+      </div>
+    </div>
+    <div class="panel" id="panel"></div>
+  </main>
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="js/content.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
